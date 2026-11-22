@@ -225,13 +225,6 @@ The experimental studies use distinct dataset collections and evaluation protoco
 
 ---
 
-## Reproducibility
-
-The repository organizes the experimental implementations and selected results into separate modules.
-
-Reproducing the reported experiments requires consistent molecular preprocessing, scaffold assignments, hyperparameter search configurations, and evaluation procedures.
-
-Detailed environment specifications, data preparation instructions, and execution commands will be documented as the repository is finalized.
 
 ---
 
