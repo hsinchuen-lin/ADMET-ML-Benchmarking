@@ -1,0 +1,10 @@
+benchmark,official_metric,official_test_mean,official_test_std
+caco2_wang,mae,0.303,0.006
+lipophilicity_astrazeneca,mae,0.566,0.014
+solubility_aqsoldb,mae,0.77,0.019
+ppbr_az,mae,9.153,0.228
+vdss_lombardo,spearman,0.711,0.007
+half_life_obach,spearman,0.531,0.019
+clearance_microsome_az,spearman,0.535,0.036
+clearance_hepatocyte_az,spearman,0.449,0.022
+ld50_zhu,mae,0.615,0.01

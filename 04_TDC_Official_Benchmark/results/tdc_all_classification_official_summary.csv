@@ -1,0 +1,14 @@
+benchmark,official_metric,official_test_mean,official_test_std,rank
+hia_hou,auroc,0.976,0.002,10
+pgp_broccatelli,auroc,0.925,0.005,6
+bioavailability_ma,auroc,0.702,0.019,N
+bbb_martins,auroc,0.905,0.009,10
+cyp2d6_veith,auprc,0.692,0.005,7
+cyp3a4_veith,auprc,0.88,0.001,6
+cyp2c9_veith,auprc,0.78,0.005,8
+cyp2d6_substrate_carbonmangels,auprc,0.679,0.027,10
+cyp3a4_substrate_carbonmangels,auroc,0.647,0.012,7
+cyp2c9_substrate_carbonmangels,auprc,0.362,0.034,16
+herg,auroc,0.837,0.011,9
+ames,auroc,0.858,0.013,5
+dili,auroc,0.91,0.012,6
